@@ -114,7 +114,7 @@ Education 🎓
 
 News 📰
 ---------------
-* 2026.12 *Our NeurIPS 2026 workshop paper **StyREx** was selected as **the Best Paper**!*
+* 2026.12 *Our NeurIPS 2026 workshop paper **StyREx** was selected as [**the Best Paper**](images/best_paper.png)!*
 
 * 2026.12 *One paper was accepted to AAAI 2027!*
 

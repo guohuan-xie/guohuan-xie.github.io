@@ -1382,6 +1382,7 @@ div.markdown-body a:hover {
 .page__footer-visitors-map {
   margin-top: 0.9em;
   line-height: 0;
+  text-align: center;
 }
 
 .page__footer-visitors-map *,
@@ -1391,7 +1392,28 @@ div.markdown-body a:hover {
   -webkit-animation: none !important;
 }
 
-.page__footer-visitors img,
+.page__footer-visitors-map > span {
+  position: relative !important;
+  display: inline-block !important;
+  margin: 0 auto !important;
+  text-align: left !important;
+  line-height: 0 !important;
+}
+
+.page__footer-visitors-map > span > img {
+  left: 0 !important;
+  top: 0 !important;
+  max-width: none !important;
+  border-radius: 8px;
+}
+
+.page__footer-visitors-map > span > span {
+  left: 0 !important;
+  top: 0 !important;
+  width: 10px !important;
+  height: 10px !important;
+}
+
 .page__footer-visitors canvas,
 .page__footer-visitors svg,
 .page__footer-visitors iframe {
@@ -1399,7 +1421,6 @@ div.markdown-body a:hover {
   max-width: 100%;
   height: auto;
   border: 0;
-  border-radius: 8px;
 }
 
 /* Back to Top Floating Button */

@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
-<link rel="stylesheet" href="{{ base_path }}/assets/css/custom.css?v=20261214b"/>
+<link rel="stylesheet" href="{{ base_path }}/assets/css/custom.css?v=20261214c"/>
 
 <style>
   .gx-pub-meta {
@@ -105,13 +105,35 @@
     border-color: #363e4c;
     color: #9aa4b2;
   }
+  .page__footer-visitors-map > span {
+    position: relative !important;
+    display: inline-block !important;
+    margin: 0 auto !important;
+    text-align: left !important;
+    line-height: 0 !important;
+  }
+  .page__footer-visitors-map > span > img {
+    left: 0 !important;
+    top: 0 !important;
+    max-width: none !important;
+    border-radius: 8px;
+  }
+  .page__footer-visitors-map > span > span {
+    left: 0 !important;
+    top: 0 !important;
+    width: 10px !important;
+    height: 10px !important;
+  }
   .page__footer-visitors-map img[width="10"][height="10"] {
     filter: none !important;
     -webkit-filter: none !important;
+    max-width: none !important;
+    border-radius: 0 !important;
     {% assign wau_pin_size = site.visitor_stats.map.amung.pin_size %}
     {% if wau_pin_size and wau_pin_size != "" %}
     width: {{ wau_pin_size }}px !important;
     height: {{ wau_pin_size }}px !important;
+    margin: 2px !important;
     {% endif %}
   }
 </style>

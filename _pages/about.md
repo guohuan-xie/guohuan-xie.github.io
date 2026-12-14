@@ -5,87 +5,46 @@ redirect_from:
   - /about/
   - /about.html
 ---
-<html> 
-<head>
-    <style>
-        body, .page__content {
-            background-color: #FFFFFF;
-            font-family: "Noto Serif", "Noto Serif SC", "Times New Roman", Times, Georgia, serif;
-            font-size: 15px;
-        }
-        .main-heading {
-            font-family: "Noto Serif", "Noto Serif SC", "Times New Roman", Times, Georgia, serif;
-            font-weight: 700;
-            text-align: center;
-            color: #ca6f6f;
-        }
-        .page__content a, div.markdown-body a {
-           text-decoration: none !important;
-           color: #ca6f6f;
-        }
-        .edu-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 16px;
-            margin: 1em 0;
-        }
-        .edu-card {
-            display: flex;
-            align-items: flex-start;
-            gap: 16px;
-            padding: 18px 20px;
-            background: #fff;
-            border: 1px solid #e8e8e8;
-            border-radius: 12px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-        }
-        .edu-card img {
-            width: 56px;
-            height: 56px;
-            object-fit: contain;
-            flex-shrink: 0;
-        }
-        .edu-card-title {
-            font-weight: 700;
-            font-size: 15px;
-            color: #333;
-            margin-bottom: 4px;
-        }
-        .edu-card-date {
-            font-size: 13px;
-            color: #888;
-            margin-bottom: 6px;
-        }
-        .edu-card-desc {
-            font-size: 14px;
-            color: #555;
-            line-height: 1.5;
-        }
-        @media (max-width: 768px) {
-            .edu-grid {
-                grid-template-columns: 1fr;
-            }
-        }
-    </style>
-</head>
-<body>
-<h1 class="main-heading">Welcome to my academic base!</h1>
-</body>
-</html>
-I am a first-year graduate student (2026–2028) at [Tsinghua University](https://www.tsinghua.edu.cn/), pursuing my Master's degree in Software Engineering advised by Prof. [Yue Gao](https://www.thss.tsinghua.edu.cn/faculty/gaoyue.htm) at the [iMoon Lab](https://www.gaoyue.org/).
 
+<div class="gx-hero-card">
+  <div class="gx-hero-eyebrow">
+    <span class="gx-hero-dot"></span>
+    <span>Tsinghua University &middot; iMoon Lab</span>
+  </div>
+  <h1 class="main-heading">Welcome to my <span>academic base</span>!</h1>
+  <p class="gx-hero-bio">
+    I am a first-year graduate student (2026–2028) at <a href="https://www.tsinghua.edu.cn/" target="_blank"><strong>Tsinghua University</strong></a>, pursuing my Master's degree in Software Engineering advised by Prof. <a href="https://www.thss.tsinghua.edu.cn/faculty/gaoyue.htm" target="_blank"><strong>Yue Gao</strong></a> at the <a href="https://www.gaoyue.org/" target="_blank"><strong>iMoon Lab</strong></a>.
+  </p>
+  <div class="gx-quick-nav">
+    <a class="gx-quick-pill" href="#research-interests"><i class="fas fa-microscope" aria-hidden="true"></i> Research</a>
+    <a class="gx-quick-pill" href="#education"><i class="fas fa-graduation-cap" aria-hidden="true"></i> Education</a>
+    <a class="gx-quick-pill" href="#news"><i class="fas fa-bolt" aria-hidden="true"></i> News</a>
+    <a class="gx-quick-pill" href="#publications"><i class="fas fa-book-open" aria-hidden="true"></i> Publications</a>
+    <a class="gx-quick-pill" href="#projects"><i class="fas fa-laptop-code" aria-hidden="true"></i> Projects</a>
+    <a class="gx-quick-pill" href="#awards"><i class="fas fa-trophy" aria-hidden="true"></i> Awards</a>
+  </div>
+</div>
 
-Research Interests 🔬
---------
-* **Multimodal Large Models**: Exploring multimodal foundation models that integrate visual, textual, and other modalities, with a focus on cross-modal understanding, reasoning, and generation.
+<h2 id="research-interests">Research Interests 🔬</h2>
+<div class="gx-interest-grid">
+  <div class="gx-interest-card">
+    <div class="gx-interest-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
+    <div class="gx-interest-title">Multimodal Large Models</div>
+    <p class="gx-interest-desc">Exploring multimodal foundation models that integrate visual, textual, and other modalities, with a focus on cross-modal understanding, reasoning, and generation.</p>
+  </div>
+  <div class="gx-interest-card">
+    <div class="gx-interest-icon"><i class="fas fa-wand-magic-sparkles" aria-hidden="true"></i></div>
+    <div class="gx-interest-title">Visual Content Generation</div>
+    <p class="gx-interest-desc">Developing generative models for image and video content creation, editing, and enhancement, with an emphasis on controllability, fidelity, and generalization.</p>
+  </div>
+  <div class="gx-interest-card">
+    <div class="gx-interest-icon"><i class="fas fa-diagram-project" aria-hidden="true"></i></div>
+    <div class="gx-interest-title">Hypergraph Learning</div>
+    <p class="gx-interest-desc">Investigating hypergraph-based models to capture high-order relationships, enhance representation learning, and improve structural modeling in complex data.</p>
+  </div>
+</div>
 
-* **Visual Content Generation**: Developing generative models for image and video content creation, editing, and enhancement, with an emphasis on controllability, fidelity, and generalization.
-
-* **Hypergraph Learning**: Investigating hypergraph-based models to capture high-order relationships, enhance representation learning, and improve structural modeling in complex data.
-
-
-Education 🎓
---------
+<h2 id="education">Education 🎓</h2>
 <div class="edu-grid">
     <div class="edu-card">
         <img src="images/tsinghua.png" alt="Tsinghua University logo" loading="lazy" decoding="async">
@@ -111,28 +70,43 @@ Education 🎓
     </div>
 </div>
 
+<h2 id="news">News 📰</h2>
+<ul class="gx-news-list">
+  <li class="gx-news-item">
+    <span class="gx-news-date">2026.12</span>
+    <span class="gx-news-content"><em>Our NeurIPS 2026 workshop paper <strong>StyREx</strong> was selected as <a href="images/best_paper.png" target="_blank"><strong>the Best Paper</strong></a>!</em> 🏆</span>
+  </li>
+  <li class="gx-news-item">
+    <span class="gx-news-date">2026.12</span>
+    <span class="gx-news-content"><em>One paper was accepted to AAAI 2027!</em> 🎉</span>
+  </li>
+  <li class="gx-news-item">
+    <span class="gx-news-date">2026.09</span>
+    <span class="gx-news-content"><em>One paper was accepted to a NeurIPS 2026 workshop as an <strong>Oral</strong> presentation!</em></span>
+  </li>
+  <li class="gx-news-item">
+    <span class="gx-news-date">2026.09</span>
+    <span class="gx-news-content"><em>Two papers were accepted to NeurIPS 2026!</em></span>
+  </li>
+  <li class="gx-news-item">
+    <span class="gx-news-date">2026.09</span>
+    <span class="gx-news-content"><em>One paper was accepted by ACM Computing Surveys (CSUR)!</em></span>
+  </li>
+  <li class="gx-news-item">
+    <span class="gx-news-date">2026.08</span>
+    <span class="gx-news-content"><em>One paper was accepted to Findings of EMNLP 2026!</em></span>
+  </li>
+  <li class="gx-news-item">
+    <span class="gx-news-date">2026.06</span>
+    <span class="gx-news-content"><em>I graduated from Nankai University. I was also featured in the university’s <a href="https://mp.weixin.qq.com/s/ZD2FKxRdWY3RG6JCJP9aEg" target="_blank">admissions publicity</a>, appearing in the same post as Zhang Yiming, founder of ByteDance. A memorable way to conclude my undergraduate journey! 🎓</em></span>
+  </li>
+  <li class="gx-news-item">
+    <span class="gx-news-date">2025.05</span>
+    <span class="gx-news-content"><em>I have set up a <a href="https://guohuan-xie.github.io">Blog Site</a>, welcome everyone to visit!</em></span>
+  </li>
+</ul>
 
-News 📰
----------------
-* 2026.12 *Our NeurIPS 2026 workshop paper **StyREx** was selected as [**the Best Paper**](images/best_paper.png)!*
-
-* 2026.12 *One paper was accepted to AAAI 2027!*
-
-* 2026.09 *One paper was accepted to a NeurIPS 2026 workshop as an **Oral** presentation!*
-
-* 2026.09 *Two papers were accepted to NeurIPS 2026!*
-
-* 2026.09 *One paper was accepted by ACM Computing Surveys (CSUR)!*
-
-* 2026.08 *One paper was accepted to Findings of EMNLP 2026!*
-
-* 2026.06 *I graduated from Nankai University. I was also featured in the university’s [admissions publicity](https://mp.weixin.qq.com/s/ZD2FKxRdWY3RG6JCJP9aEg), appearing in the same post as Zhang Yiming, founder of ByteDance. A memorable way to conclude my undergraduate journey! 🎓*
-
-* 2025.05 *I have set up a [Blog Site](https://guohuan-xie.github.io), welcome everyone to visit!*
-
-
-Internships 🧪
---------------
+<h2 id="internships">Internships 🧪</h2>
 <div class="item-list">
 <!-- <div class="item-card">
     <img class="item-card-logo" src="images/kling.png" alt="Kling logo" loading="lazy" decoding="async">
@@ -146,19 +120,17 @@ Internships 🧪
     <img class="item-card-logo" src="images/nku.png" alt="Nankai logo" loading="lazy" decoding="async">
     <div class="item-card-body">
         <strong>Media Computing Lab</strong><br>
-        2024.08 – 2025.10<br>
+        <span class="edu-card-date">2024.08 – 2025.10</span><br>
         Research intern, advised by <a href="https://yun-liu.github.io/" target="_blank"><em>Yun Liu</em></a> and <a href="https://mmcheng.net/" target="_blank"><em>Ming-Ming Cheng</em></a>
     </div>
 </div>
 </div>
 
-Publications 📚
---------------
+<h2 id="publications">Publications 📚</h2>
 {% include base_path %}
 {% include publications-list.html %}
 
-Projects 💻
---------
+<h2 id="projects">Projects 💻</h2>
 <div class="item-list">
 <div class="item-card">
     <div class="item-card-thumb">
@@ -167,22 +139,63 @@ Projects 💻
     <div class="item-card-body">
         <strong>Immortal Verse: The Journey of Li Bai</strong><br>
         2025 Migu M-Zone Most Valuable Application Award (3/1143, Top 0.3%) – 50,000 CNY.<br>
-      <a href="https://github.com/xiemol/-Poetry-fairy-chanting"><em>[Code]</em></a> 
-      <a href="https://guohuan-xie.github.io/files/shixianyin.mp4"><em>[Demo]</em></a>
-      <a href="https://epaper.tianjinwe.com/tjrb/html/2025-12/08/content_143080_2904075.htm"><em>[Report]</em></a>
+      <a href="https://github.com/xiemol/-Poetry-fairy-chanting" target="_blank"><em>[Code]</em></a>
+      <a href="https://guohuan-xie.github.io/files/shixianyin.mp4" target="_blank"><em>[Demo]</em></a>
+      <a href="https://epaper.tianjinwe.com/tjrb/html/2025-12/08/content_143080_2904075.htm" target="_blank"><em>[Report]</em></a>
     </div>
 </div>
 </div>
 
-Academic Service ✍️
---------
-- *reviewer:IJCAI2026,ICMR2026,ICLR2027*
+<h2 id="academic-service">Academic Service ✍️</h2>
+<div class="gx-service-pills">
+  <span class="gx-service-label">Conference Reviewer:</span>
+  <span class="gx-venue-pill"><i class="fas fa-check-circle" aria-hidden="true"></i> IJCAI 2026</span>
+  <span class="gx-venue-pill"><i class="fas fa-check-circle" aria-hidden="true"></i> ICMR 2026</span>
+  <span class="gx-venue-pill"><i class="fas fa-check-circle" aria-hidden="true"></i> ICLR 2027</span>
+</div>
 
-Awards 🏆
----------------
-- *2026: Outstanding Graduate of Nankai University*
-- *2025: BYD Scholarship – 10,000 CNY*
-- *2024,2025: National Scholarship(1/127, 1/130, Top 0.8%) – 10,000 CNY*
-- *2024: Second Prize, National Level, China Mathematical Contest in Modeling（Top 2%）*
-- *2023: Gong-Neng Scholarship of Nankai University(5%) - 5000CNY*
-- *2023,2024,2025: Outstanding Student of Nankai University*
+<h2 id="awards">Awards 🏆</h2>
+<ul class="gx-awards-list">
+  <li class="gx-award-item">
+    <div class="gx-award-left">
+      <span class="gx-award-year">2026</span>
+      <span class="gx-award-title">Outstanding Graduate of Nankai University</span>
+    </div>
+    <span class="gx-award-badge">Honor</span>
+  </li>
+  <li class="gx-award-item">
+    <div class="gx-award-left">
+      <span class="gx-award-year">2025</span>
+      <span class="gx-award-title">BYD Scholarship</span>
+    </div>
+    <span class="gx-award-badge">10,000 CNY</span>
+  </li>
+  <li class="gx-award-item">
+    <div class="gx-award-left">
+      <span class="gx-award-year">2024, 2025</span>
+      <span class="gx-award-title">National Scholarship (1/127, 1/130)</span>
+    </div>
+    <span class="gx-award-badge">Top 0.8% &middot; 10,000 CNY</span>
+  </li>
+  <li class="gx-award-item">
+    <div class="gx-award-left">
+      <span class="gx-award-year">2024</span>
+      <span class="gx-award-title">Second Prize, National Level, China Mathematical Contest in Modeling</span>
+    </div>
+    <span class="gx-award-badge">Top 2%</span>
+  </li>
+  <li class="gx-award-item">
+    <div class="gx-award-left">
+      <span class="gx-award-year">2023</span>
+      <span class="gx-award-title">Gong-Neng Scholarship of Nankai University (5%)</span>
+    </div>
+    <span class="gx-award-badge">5,000 CNY</span>
+  </li>
+  <li class="gx-award-item">
+    <div class="gx-award-left">
+      <span class="gx-award-year">2023–2025</span>
+      <span class="gx-award-title">Outstanding Student of Nankai University</span>
+    </div>
+    <span class="gx-award-badge">3&times; Recipient</span>
+  </li>
+</ul>

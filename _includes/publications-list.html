@@ -1,5 +1,14 @@
-<div class="item-list">
-<div class="item-card">
+<div class="gx-pub-toolbar">
+  <div class="gx-pub-filters" role="tablist" aria-label="Filter publications">
+    <button type="button" class="gx-filter-btn is-active" data-filter="all">All (7)</button>
+    <button type="button" class="gx-filter-btn" data-filter="first">First / Co-First (3)</button>
+    <button type="button" class="gx-filter-btn" data-filter="top">CCF-A / SCI Q1 (4)</button>
+    <button type="button" class="gx-filter-btn" data-filter="award">Best Paper &amp; Oral (1)</button>
+  </div>
+</div>
+
+<div class="item-list" id="gx-pub-list">
+<div class="item-card" data-pub-cat="all top">
     <div class="item-card-thumb">
         <span class="item-card-badge">AAAI 2027 · CCF A</span>
         <img class="item-card-thumb-image--contain" src="{{ base_path }}/images/tutorforge.png" alt="TutorForge framework" width="200" height="100" loading="lazy" decoding="async">
@@ -25,7 +34,7 @@
         </i>
     </div>
 </div>
-<div class="item-card">
+<div class="item-card" data-pub-cat="all first award">
     <div class="item-card-thumb">
         <span class="item-card-badge item-card-badge--long">NeurIPS 2026 Workshop · Oral · Best Paper</span>
         <img class="item-card-thumb-image--contain" src="{{ base_path }}/images/StyREx.png" alt="StyREx training-free style recipe search framework" width="200" height="100" loading="lazy" decoding="async">
@@ -42,10 +51,10 @@
             <a href="https://openreview.net/profile?id=~Siqi_Li2" target="_blank">Siqi Li</a>&dagger;
         </i><br>
         <span style="font-size: 12px;"><sup>*</sup> Equal contribution.</span><br>
-        <a href="https://mengqi-lei.github.io/assets/pdf/styrex-2026.pdf"><em>[Paper]</em></a> <a href="https://liuj-2023.github.io/EvoRobust-NeurIPS2026/"><em>[Workshop]</em></a> <a href="{{ base_path }}/images/best_paper.png" target="_blank"><em>[Award]</em></a>
+        <a href="https://mengqi-lei.github.io/assets/pdf/styrex-2026.pdf" target="_blank"><em>[Paper]</em></a> <a href="https://liuj-2023.github.io/EvoRobust-NeurIPS2026/" target="_blank"><em>[Workshop]</em></a> <a href="{{ base_path }}/images/best_paper.png" target="_blank"><em>[Award]</em></a>
     </div>
 </div>
-<div class="item-card">
+<div class="item-card" data-pub-cat="all top">
     <div class="item-card-thumb">
         <span class="item-card-badge">NeurIPS 2026 · CCF A</span>
         <img src="{{ base_path }}/images/precomem.png" alt="PreCoMem memory evolution framework" width="200" height="100" loading="lazy" decoding="async">
@@ -65,10 +74,10 @@
             <a href="https://guohuan-xie.github.io/" target="_blank">Haining Zhang</a>, and
             <a href="https://guohuan-xie.github.io/" target="_blank">Wei Wang</a>&dagger;
         </i><br>
-        <a href="https://arxiv.org/abs/2610.29467"><em>[arXiv]</em></a> <a href="https://github.com/ZhongWishing/PreCoMem"><em>[Code]</em></a>
+        <a href="https://arxiv.org/abs/2610.29467" target="_blank"><em>[arXiv]</em></a> <a href="https://github.com/ZhongWishing/PreCoMem" target="_blank"><em>[Code]</em></a>
     </div>
 </div>
-<div class="item-card">
+<div class="item-card" data-pub-cat="all top">
     <div class="item-card-thumb">
         <span class="item-card-badge">NeurIPS 2026 · CCF A</span>
         <img class="item-card-thumb-image--contain" src="{{ base_path }}/images/vic.png" alt="Vision Correlators framework" width="200" height="100" loading="lazy" decoding="async">
@@ -85,10 +94,10 @@
             <a href="https://faculty.xjtu.edu.cn/nnzheng/zh_CN/index.htm" target="_blank">Nanning Zheng</a>, and
             <a href="https://www.gaoyue.org/" target="_blank">Yue Gao</a>&dagger;
         </i><br>
-        <a href="https://github.com/Mengqi-Lei/vision-correlator/blob/main/paper/Vision-Correlators.pdf"><em>[Paper]</em></a> <a href="https://github.com/Mengqi-Lei/vision-correlator"><em>[Code]</em></a>
+        <a href="https://github.com/Mengqi-Lei/vision-correlator/blob/main/paper/Vision-Correlators.pdf" target="_blank"><em>[Paper]</em></a> <a href="https://github.com/Mengqi-Lei/vision-correlator" target="_blank"><em>[Code]</em></a>
     </div>
 </div>
-<div class="item-card">
+<div class="item-card" data-pub-cat="all">
     <div class="item-card-thumb">
         <span class="item-card-badge">EMNLP 2026 Findings · CCF B</span>
         <img src="{{ base_path }}/images/evalmem_framework.png" alt="EvalMem framework" width="200" height="100" loading="lazy" decoding="async">
@@ -112,12 +121,12 @@
             <a href="https://guohuan-xie.github.io/" target="_blank">Haining Zhang</a>, and
             <a href="https://guohuan-xie.github.io/" target="_blank">Wei Wang</a>&dagger;
         </i><br>
-        <a href="https://arxiv.org/abs/2609.22231"><em>[arXiv]</em></a> <a href="https://github.com/ZeyuuLiu/EvalMem"><em>[Code]</em></a>
+        <a href="https://arxiv.org/abs/2609.22231" target="_blank"><em>[arXiv]</em></a> <a href="https://github.com/ZeyuuLiu/EvalMem" target="_blank"><em>[Code]</em></a>
     </div>
 </div>
-<div class="item-card">
+<div class="item-card" data-pub-cat="all first">
     <div class="item-card-thumb">
-        <span class="item-card-badge">under review</span>
+        <span class="item-card-badge item-card-badge--review">under review</span>
         <img src="{{ base_path }}/images/syn4seg.png" alt="Syn4Seg" width="200" height="100" loading="lazy" decoding="async">
     </div>
     <div class="item-card-body">
@@ -130,10 +139,10 @@
             <a href="https://mmcheng.net/" target="_blank">Ming-Ming Cheng</a>, and
             <a href="https://yun-liu.github.io/" target="_blank">Yun Liu</a>&dagger;
         </i><br>
-        <a href="https://arxiv.org/pdf/2603.27206"><em>[arXiv]</em></a> <a href="https://github.com/guohuan-xie/Syn4Seg"><em>[Code]</em></a>
+        <a href="https://arxiv.org/pdf/2603.27206" target="_blank"><em>[arXiv]</em></a> <a href="https://github.com/guohuan-xie/Syn4Seg" target="_blank"><em>[Code]</em></a>
     </div>
 </div>
-<div class="item-card">
+<div class="item-card" data-pub-cat="all first top">
     <div class="item-card-thumb">
         <span class="item-card-badge">CSUR 2026 · SCI 一区 · IF 30.4</span>
         <img src="{{ base_path }}/images/vsp_evolution.png" alt="VSP evolution timeline" width="200" height="100" loading="lazy" decoding="async">
@@ -149,7 +158,7 @@
             <a href="https://scholar.google.com.hk/citations?user=qd8Blw0AAAAJ&hl=zh-CN" target="_blank">Guolei Sun</a>, and
             <a href="https://yun-liu.github.io/" target="_blank">Yun Liu</a>&dagger;
         </i><br>
-        <a href="https://arxiv.org/abs/2506.13552"><em>[arXiv]</em></a><a href="https://github.com/guohuan-xie/Awesome-VSP"><em>[Code]</em></a>
+        <a href="https://arxiv.org/abs/2506.13552" target="_blank"><em>[arXiv]</em></a><a href="https://github.com/guohuan-xie/Awesome-VSP" target="_blank"><em>[Code]</em></a>
     </div>
 </div>
 </div>

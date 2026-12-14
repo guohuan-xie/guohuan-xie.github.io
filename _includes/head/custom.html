@@ -26,9 +26,85 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&family=Noto+Serif+SC:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
-<link rel="stylesheet" href="{{ base_path }}/assets/css/custom.css"/>
+<link rel="stylesheet" href="{{ base_path }}/assets/css/custom.css?v=20261214b"/>
 
 <style>
+  .gx-pub-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-size: 12px;
+    line-height: 1.35;
+  }
+  .gx-pub-venue {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 10px;
+    border-radius: 6px;
+    background: rgba(31, 75, 122, 0.11);
+    border: 1.5px solid rgba(31, 75, 122, 0.32);
+    color: #1f4b7a;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    box-shadow: 0 1px 2px rgba(31, 75, 122, 0.08);
+  }
+  .gx-pub-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 10px;
+    border-radius: 6px;
+    background: rgba(158, 51, 51, 0.1);
+    border: 1.5px solid rgba(158, 51, 51, 0.34);
+    color: #9e3333;
+    font-weight: 700;
+    box-shadow: 0 1px 2px rgba(158, 51, 51, 0.08);
+  }
+  .gx-pub-tag--oral {
+    background: rgba(158, 51, 51, 0.13);
+    border-color: rgba(158, 51, 51, 0.42);
+    color: #9e3333;
+  }
+  .gx-pub-tag--award {
+    background: linear-gradient(135deg, #9e3333, #c87d20);
+    border: 1.5px solid rgba(158, 51, 51, 0.5);
+    color: #ffffff !important;
+    box-shadow: 0 2px 8px rgba(158, 51, 51, 0.25);
+  }
+  .gx-pub-tag--gold {
+    background: #fcf4e4;
+    border: 1.5px solid rgba(181, 124, 30, 0.42);
+    color: #a86f14;
+  }
+  .gx-pub-tag--muted {
+    background: #f3efe9;
+    border: 1.5px solid #d5cfc3;
+    color: #5c6572;
+    font-weight: 600;
+  }
+  html[data-theme="dark"] .gx-pub-venue {
+    background: rgba(91, 155, 224, 0.18);
+    border-color: rgba(91, 155, 224, 0.45);
+    color: #8abdf2;
+  }
+  html[data-theme="dark"] .gx-pub-tag,
+  html[data-theme="dark"] .gx-pub-tag--oral {
+    background: rgba(229, 115, 115, 0.18);
+    border-color: rgba(229, 115, 115, 0.45);
+    color: #f29b9b;
+  }
+  html[data-theme="dark"] .gx-pub-tag--gold {
+    background: rgba(240, 190, 89, 0.16);
+    border-color: rgba(240, 190, 89, 0.45);
+    color: #f2c66d;
+  }
+  html[data-theme="dark"] .gx-pub-tag--muted {
+    background: #212730;
+    border-color: #363e4c;
+    color: #9aa4b2;
+  }
   .page__footer-visitors-map img[width="10"][height="10"] {
     filter: none !important;
     -webkit-filter: none !important;

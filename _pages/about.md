@@ -121,7 +121,7 @@ redirect_from:
     <div class="item-card-body">
         <strong>Media Computing Lab</strong><br>
         <span class="edu-card-date">2024.08 – 2025.10</span><br>
-        Research intern, advised by <a href="https://yun-liu.github.io/" target="_blank"><em>Yun Liu</em></a> and <a href="https://mmcheng.net/" target="_blank"><em>Ming-Ming Cheng</em></a>
+        <span class="edu-card-desc">Research intern, advised by <a href="https://yun-liu.github.io/" target="_blank"><em>Yun Liu</em></a> and <a href="https://mmcheng.net/" target="_blank"><em>Ming-Ming Cheng</em></a></span>
     </div>
 </div>
 </div>
@@ -156,6 +156,13 @@ redirect_from:
 
 <h2 id="awards">Awards 🏆</h2>
 <ul class="gx-awards-list">
+  <li class="gx-award-item">
+    <div class="gx-award-left">
+      <span class="gx-award-year">2026</span>
+      <span class="gx-award-title">Google Best Paper Award, NeurIPS 2026 EvoRobust Workshop (<a href="images/best_paper.png" target="_blank">Certificate</a>)</span>
+    </div>
+    <span class="gx-award-badge">🏆 Best Paper</span>
+  </li>
   <li class="gx-award-item">
     <div class="gx-award-left">
       <span class="gx-award-year">2026</span>

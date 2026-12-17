@@ -153,6 +153,10 @@ redirect_from:
   <span class="gx-venue-pill"><i class="fas fa-check-circle" aria-hidden="true"></i> ICMR 2026</span>
   <span class="gx-venue-pill"><i class="fas fa-check-circle" aria-hidden="true"></i> ICLR 2027</span>
 </div>
+<div class="gx-service-pills">
+  <span class="gx-service-label">Journal Reviewer:</span>
+  <span class="gx-venue-pill"><i class="fas fa-check-circle" aria-hidden="true"></i> IEEE Transactions on Affective Computing (TAFFC)</span>
+</div>
 
 <h2 id="awards">Awards 🏆</h2>
 <ul class="gx-awards-list">

@@ -78,11 +78,11 @@ redirect_from:
   </li>
   <li class="gx-news-item">
     <span class="gx-news-date">2026.12</span>
-    <span class="gx-news-content"><em>One paper was accepted to AAAI 2027!</em> 🎉</span>
+    <span class="gx-news-content"><em>Our paper <strong>TutorForge</strong> was accepted to AAAI 2027 as an <strong>Oral</strong> presentation!</em> 🎉</span>
   </li>
   <li class="gx-news-item">
     <span class="gx-news-date">2026.09</span>
-    <span class="gx-news-content"><em>One paper was accepted to a NeurIPS 2026 workshop as an <strong>Oral</strong> presentation!</em></span>
+    <span class="gx-news-content"><em>Our paper <strong>StyREx</strong> was accepted to a NeurIPS 2026 workshop as an <strong>Oral</strong> presentation!</em></span>
   </li>
   <li class="gx-news-item">
     <span class="gx-news-date">2026.09</span>

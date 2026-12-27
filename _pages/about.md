@@ -74,6 +74,10 @@ redirect_from:
 <ul class="gx-news-list">
   <li class="gx-news-item">
     <span class="gx-news-date">2026.12</span>
+    <span class="gx-news-content"><em>Our paper <strong>Syn4Seg</strong> was accepted by IEEE Transactions on Multimedia (TMM)!</em> 🎉</span>
+  </li>
+  <li class="gx-news-item">
+    <span class="gx-news-date">2026.12</span>
     <span class="gx-news-content"><em>Our paper <strong>TutorForge</strong> was accepted to AAAI 2027 as an <strong>Oral</strong> presentation!</em> 🎉</span>
   </li>
   <li class="gx-news-item">

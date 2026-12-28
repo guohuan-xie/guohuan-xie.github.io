@@ -50,7 +50,7 @@ redirect_from:
         <img src="images/tsinghua.png" alt="Tsinghua University logo" loading="lazy" decoding="async">
         <div>
             <div class="edu-card-title">Tsinghua University</div>
-            <div class="edu-card-date">Sep 2026 –</div>
+            <div class="edu-card-date">Aug 2026 –</div>
             <div class="edu-card-desc">
                 M.S. in Software Engineering<br>
                 Advised by Prof. <a href="https://www.thss.tsinghua.edu.cn/faculty/gaoyue.htm" target="_blank"><em>Yue Gao</em></a> at <a href="https://www.gaoyue.org/" target="_blank"><em>iMoon Lab</em></a>

@@ -156,6 +156,7 @@ redirect_from:
   <span class="gx-venue-pill"><i class="fas fa-check-circle" aria-hidden="true"></i> IJCAI 2026</span>
   <span class="gx-venue-pill"><i class="fas fa-check-circle" aria-hidden="true"></i> ICMR 2026</span>
   <span class="gx-venue-pill"><i class="fas fa-check-circle" aria-hidden="true"></i> ICLR 2027</span>
+  <span class="gx-venue-pill"><i class="fas fa-check-circle" aria-hidden="true"></i> CVPR 2027</span>
 </div>
 <div class="gx-service-pills">
   <span class="gx-service-label">Journal Reviewer:</span>
